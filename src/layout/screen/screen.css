@@ -1,0 +1,49 @@
+/* Pantalla completa: arriba (título) / medio (contenido) / abajo-izquierda (acciones). */
+.screen {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: calc(var(--space-3) + env(safe-area-inset-top)) var(--space-3) calc(var(--space-3) + env(safe-area-inset-bottom));
+}
+
+.screen__top {
+    flex: none;
+}
+
+.screen__middle {
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 0;
+    padding: var(--space-5) 0;
+}
+
+.screen__bottom {
+    flex: none;
+}
+
+/* Variante: alto fijo y el medio scrollea (listas largas), las acciones siguen abajo. */
+.screen--fixed {
+    height: 100vh;
+    height: 100dvh;
+}
+
+.screen--fixed .screen__middle {
+    justify-content: flex-start;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.screen--fixed .screen__bottom {
+    padding-top: var(--space-4);
+}
+
+/* Desktop: misma pantalla, centrada en una columna angosta. */
+@media (min-width: 768px) {
+    .screen {
+        max-width: 480px;
+        margin: 0 auto;
+    }
+}

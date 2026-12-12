@@ -1,0 +1,11 @@
+:root {
+    --font-body: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --font-jp: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
+
+    --text-s: 1rem;
+    --text-m: 1.5rem;
+    --text-l: 2rem;
+    --text-xl: 3rem;
+
+    --leading-tight: 1.1;
+}

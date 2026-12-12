@@ -1,0 +1,28 @@
+/* ============================================
+   STYLES
+   ============================================ */
+/* tokens */
+@import url('./styles/tokens/tokens-colors.css');
+@import url('./styles/tokens/tokens-spacing.css');
+@import url('./styles/tokens/tokens-typography.css');
+@import url('./styles/tokens/tokens-radius.css');
+
+/* base */
+@import url('./styles/base/reset.css');
+@import url('./styles/base/base.css');
+@import url('./styles/base/typography.css');
+@import url('./styles/base/utilities.css');
+
+/* semantic */
+@import url('./styles/semantic/semantic-links.css');
+
+/* ============================================
+   LAYOUT
+   ============================================ */
+@import url('./layout/screen/screen.css');
+
+/* ============================================
+   COMPONENTS
+   ============================================ */
+@import url('./components/conversor/conversor.css');
+@import url('./components/traductor/traductor.css');

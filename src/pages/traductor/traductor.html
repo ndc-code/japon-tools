@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Traductor · Japón Tools</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="manifest" href="../../../manifest.webmanifest" />
+    <link rel="icon" href="../../../src/assets/icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="../../../src/assets/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Japón" />
+    <link rel="stylesheet" href="../../styles.css" />
+</head>
+
+<body data-traductor>
+    <!-- Vista: Traducir -->
+    <main class="screen" data-view="translate">
+        <div class="screen__top">
+            <h1>Traductor</h1>
+            <button class="link" type="button" data-tr-dir>ES → JA</button>
+        </div>
+
+        <div class="screen__middle">
+            <label class="visually-hidden" for="tr-input">Texto a traducir</label>
+            <textarea class="traductor__input" id="tr-input" rows="3" placeholder="Escribí acá…"
+                data-tr-input></textarea>
+            <p class="muted text-s traductor__counter" data-tr-counter>0/500</p>
+            <p class="traductor__result" aria-live="polite" data-tr-result></p>
+            <p class="muted text-m" aria-live="polite" data-tr-error></p>
+        </div>
+
+        <nav class="screen__bottom">
+            <button class="link" type="button" data-tr-go>Traducir</button>
+            <div class="link-row" data-tr-actions hidden>
+                <button class="link" type="button" data-tr-speak>Escuchar</button>
+                <button class="link" type="button" data-tr-show>Mostrar</button>
+            </div>
+            <button class="link" type="button" data-tr-to="phrases">Frases</button>
+            <a class="link" href="../../../index.html">← Tools</a>
+        </nav>
+    </main>
+
+    <!-- Vista: Frases (funciona sin internet) -->
+    <main class="screen screen--fixed" data-view="phrases" hidden>
+        <div class="screen__top">
+            <h1>Frases</h1>
+            <div class="link-row text-m" data-ph-categories></div>
+        </div>
+
+        <ul class="screen__middle traductor__phrases" data-ph-list></ul>
+
+        <nav class="screen__bottom">
+            <button class="link" type="button" data-tr-to="translate">Traducir</button>
+            <a class="link" href="../../../index.html">← Tools</a>
+        </nav>
+    </main>
+
+    <!-- Mostrar: texto enorme para enseñárselo a alguien -->
+    <div class="traductor__show" role="dialog" aria-modal="true" aria-label="Mostrar frase" data-show hidden>
+        <p class="traductor__show-main" data-show-main></p>
+        <p class="muted text-m" data-show-sub></p>
+        <button class="link traductor__show-close" type="button" data-show-close>Cerrar</button>
+    </div>
+
+    <script type="module" src="../../main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,6 @@
+.DS_Store
+.superpowers/
+.claude/settings.local.json
+
+# Referencia de estructura, no se publica
+inspo/

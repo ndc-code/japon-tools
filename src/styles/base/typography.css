@@ -1,0 +1,9 @@
+h1,
+h2 {
+    font-size: var(--text-l);
+    font-weight: 400;
+}
+
+.jp {
+    font-family: var(--font-jp);
+}

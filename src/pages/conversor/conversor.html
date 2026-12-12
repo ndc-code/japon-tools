@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Conversor · Japón Tools</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="manifest" href="../../../manifest.webmanifest" />
+    <link rel="icon" href="../../../src/assets/icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="../../../src/assets/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Japón" />
+    <link rel="stylesheet" href="../../styles.css" />
+</head>
+
+<body>
+    <main class="screen conversor" data-conversor>
+        <div class="screen__top">
+            <h1>Conversor</h1>
+            <p class="muted text-m" data-conversor-status>Buscando cotización…</p>
+        </div>
+
+        <div class="screen__middle">
+            <label class="conversor__field">
+                <span class="conversor__symbol" data-conversor-from>¥</span>
+                <input class="conversor__input" type="text" inputmode="decimal" autocomplete="off" placeholder="0"
+                    aria-label="Monto" data-conversor-input disabled />
+            </label>
+            <output class="conversor__result text-xl" aria-live="polite" data-conversor-result></output>
+        </div>
+
+        <nav class="screen__bottom">
+            <div class="link-row" data-conversor-quick></div>
+            <button class="link" type="button" data-conversor-swap>⇅ Invertir</button>
+            <a class="link" href="../../../index.html">← Tools</a>
+        </nav>
+    </main>
+    <script type="module" src="../../main.js"></script>
+</body>
+
+</html>

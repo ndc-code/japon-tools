@@ -1,0 +1,36 @@
+/* Links y acciones: azul puro, sin subrayado, una línea, fáciles de tocar.
+   button.link se ve idéntico a a.link. */
+.link {
+    display: block;
+    min-height: var(--tap-min);
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--color-link);
+    font-size: inherit;
+    line-height: var(--leading-tight);
+    text-align: left;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.link:disabled {
+    color: var(--color-muted);
+    cursor: default;
+}
+
+.link:focus-visible {
+    outline: 2px solid var(--color-link);
+    outline-offset: 2px;
+}
+
+/* Varios links en una misma línea (ej: montos rápidos). */
+.link-row {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 0.6em;
+}
+
+.link-row .link {
+    display: inline-block;
+}

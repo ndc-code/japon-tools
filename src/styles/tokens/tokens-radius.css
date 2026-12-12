@@ -1,0 +1,4 @@
+/* Sin bordes redondeados: estilo brutalista. */
+:root {
+    --radius: 0;
+}

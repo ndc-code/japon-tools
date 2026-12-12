@@ -1,0 +1,33 @@
+.conversor__field {
+    display: flex;
+    align-items: baseline;
+    gap: 0.15em;
+    font-size: var(--text-xl);
+    border-bottom: 1px solid var(--color-line);
+}
+
+.conversor__symbol {
+    flex: none;
+}
+
+.conversor__input {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    border-radius: var(--radius);
+    background: none;
+    font-size: inherit;
+    outline: none;
+}
+
+.conversor__input::placeholder {
+    color: var(--color-muted);
+}
+
+.conversor__result {
+    display: block;
+    min-height: 1.1em;
+    margin-top: var(--space-3);
+    overflow-wrap: anywhere;
+}

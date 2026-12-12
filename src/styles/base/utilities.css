@@ -1,0 +1,24 @@
+.muted {
+    color: var(--color-muted);
+}
+
+.text-s {
+    font-size: var(--text-s);
+}
+
+.text-m {
+    font-size: var(--text-m);
+}
+
+.text-xl {
+    font-size: var(--text-xl);
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
