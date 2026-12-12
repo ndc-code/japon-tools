@@ -4,6 +4,15 @@ h2 {
     font-weight: 400;
 }
 
+/* Palabra resaltada en el título (negativo), solo en desktop. */
+@media (min-width: 1024px) {
+    .highlight {
+        padding: 0 0.08em;
+        background: var(--color-text);
+        color: var(--color-bg);
+    }
+}
+
 .jp {
     font-family: var(--font-jp);
 }

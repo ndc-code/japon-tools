@@ -7,3 +7,10 @@
     --space-6: 2.5rem;
     --tap-min: 44px;
 }
+
+@media (min-width: 1024px) {
+    :root {
+        --space-3: clamp(0.625rem, 1.5vw, 1.75rem);
+        --space-5: clamp(1.5rem, 3vw, 3rem);
+    }
+}

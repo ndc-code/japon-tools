@@ -1,6 +1,6 @@
 /* Service worker: guarda toda la app para abrirla sin señal.
    Al agregar o cambiar archivos: sumarlos a PRECACHE y subir CACHE (v2, v3…). */
-const CACHE = "japon-tools-v5";
+const CACHE = "japon-tools-v8";
 
 const PRECACHE = [
     "./",

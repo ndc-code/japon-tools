@@ -132,3 +132,18 @@
 .traductor__show-close {
     margin-top: auto;
 }
+
+/* Desktop: frases en columnas y textarea más grande. */
+@media (min-width: 1024px) {
+    .traductor__phrases {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(28rem, 1fr));
+        align-content: start;
+        column-gap: var(--space-6);
+        row-gap: var(--space-5);
+    }
+
+    .traductor__input {
+        font-size: var(--text-l);
+    }
+}

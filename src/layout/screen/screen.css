@@ -40,10 +40,19 @@
     padding-top: var(--space-4);
 }
 
-/* Desktop: misma pantalla, centrada en una columna angosta. */
-@media (min-width: 768px) {
-    .screen {
-        max-width: 480px;
-        margin: 0 auto;
+/* Desktop: ancho completo; las acciones de abajo pasan a una sola fila,
+   repartidas de borde a borde (primera a la izquierda, última a la derecha). */
+@media (min-width: 1024px) {
+    .screen__bottom {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: flex-end;
+        column-gap: var(--space-5);
+    }
+
+    .screen__bottom > .link,
+    .screen__bottom > .link-row .link {
+        min-height: 0;
     }
 }

@@ -55,7 +55,8 @@ Cada módulo de UI arranca solo si existe su raíz (`[data-conversor]`, `[data-t
 
 ## Reglas de estilo
 
-- **Mobile es la fuente de verdad.** Estilos base = celular (probar a 375×812). Desktop solo con `@media (min-width: ...)` al final del archivo. (Invierte la regla de la inspo.)
+- **Mobile es la fuente de verdad.** Estilos base = celular (probar a 375×812). Desktop solo con `@media (min-width: 1024px)` al final del archivo. (Invierte la regla de la inspo.)
+- **Desktop** (≥1024px, probar a 1280×720): ancho completo, tipografía que escala con `vw` (tokens), las acciones de `.screen__bottom` en una sola fila repartida de borde a borde, y la última palabra del título del home en negativo (`.highlight`).
 - Fondo blanco, texto negro, links/acciones azul `#0000ff` sin subrayado. Helvetica. Sin cards, sombras, bordes redondeados ni íconos decorativos.
 - Pantalla `.screen` de alto completo: título arriba-izquierda, contenido al medio, **acciones y navegación apiladas abajo-izquierda**, una por línea.
 - Fuentes solo del sistema (nada que descargar → funciona offline).

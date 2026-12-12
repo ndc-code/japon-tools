@@ -9,3 +9,13 @@
 
     --leading-tight: 1.1;
 }
+
+/* Desktop: la tipografía crece con el ancho de pantalla (como la referencia). */
+@media (min-width: 1024px) {
+    :root {
+        --text-s: clamp(1rem, 1.1vw, 1.25rem);
+        --text-m: clamp(1.5rem, 2.4vw, 2.5rem);
+        --text-l: clamp(2rem, 5.2vw, 5.5rem);
+        --text-xl: clamp(3rem, 8vw, 8.5rem);
+    }
+}

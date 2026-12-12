@@ -31,3 +31,10 @@
     margin-top: var(--space-3);
     overflow-wrap: anywhere;
 }
+
+/* Desktop: montos rápidos en su propia línea; debajo, Invertir a la izquierda y Tools a la derecha. */
+@media (min-width: 1024px) {
+    [data-conversor-quick] {
+        flex-basis: 100%;
+    }
+}
