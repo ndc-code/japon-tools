@@ -1,6 +1,6 @@
 /* Service worker: guarda toda la app para abrirla sin señal.
    Al agregar o cambiar archivos: sumarlos a PRECACHE y subir CACHE (v2, v3…). */
-const CACHE = "japon-tools-v8";
+const CACHE = "japon-tools-v10";
 
 const PRECACHE = [
     "./",
@@ -28,8 +28,21 @@ const PRECACHE = [
     "./src/components/traductor/traductor.js",
     "./src/components/traductor/translate.js",
     "./src/components/traductor/phrases.js",
+    "./src/components/trenes/trenes.css",
+    "./src/components/trenes/trenes.js",
+    "./src/components/trenes/network.js",
+    "./src/components/trenes/map.js",
+    "./src/components/trenes/route.js",
+    "./src/components/trenes/places.js",
+    "./src/components/trenes/data/tokio.js",
+    "./src/components/trenes/data/kioto.js",
+    "./src/components/trenes/data/osaka.js",
+    "./src/components/trenes/data/shinkansen.js",
+    "./src/vendor/three/three.module.js",
+    "./src/vendor/three/three.core.js",
     "./src/pages/conversor/conversor.html",
     "./src/pages/traductor/traductor.html",
+    "./src/pages/trenes/trenes.html",
     "./src/assets/icons/icon.svg",
     "./src/assets/icons/icon-192.png",
     "./src/assets/icons/icon-512.png",

@@ -40,11 +40,13 @@ src/styles.css                   → única entrada de CSS, en capas:
   src/layout/screen/             → layout de pantalla
   src/components/<tool>/         → <tool>.css, <tool>.js (UI) + módulos de lógica pura
 src/pages/<tool>/<tool>.html     → una página por tool
+src/vendor/three/                → Three.js 0.188.0 minificado (solo lo carga Trenes)
+scripts/build-trenes.mjs         → regenera src/components/trenes/data/ desde OpenStreetMap (a mano)
 sw.js, manifest.webmanifest      → instalable + offline
 tests/                           → tests de la lógica
 ```
 
-Cada módulo de UI arranca solo si existe su raíz (`[data-conversor]`, `[data-traductor]`), así `main.js` puede importar todo en todas las páginas.
+Cada módulo de UI arranca solo si existe su raíz (`[data-conversor]`, `[data-traductor]`, `[data-trenes]`), así `main.js` puede importar todo en todas las páginas.
 
 ### Agregar una tool
 
@@ -57,7 +59,7 @@ Cada módulo de UI arranca solo si existe su raíz (`[data-conversor]`, `[data-t
 
 - **Mobile es la fuente de verdad.** Estilos base = celular (probar a 375×812). Desktop solo con `@media (min-width: 1024px)` al final del archivo. (Invierte la regla de la inspo.)
 - **Desktop** (≥1024px, probar a 1280×720): ancho completo, tipografía que escala con `vw` (tokens), las acciones de `.screen__bottom` en una sola fila repartida de borde a borde, y la última palabra del título del home en negativo (`.highlight`).
-- Fondo blanco, texto negro, links/acciones azul `#0000ff` sin subrayado. Helvetica. Sin cards, sombras, bordes redondeados ni íconos decorativos.
+- Fondo blanco, texto negro, links/acciones azul `#0000ff` sin subrayado. Helvetica. Sin cards, sombras, bordes redondeados ni íconos decorativos. Excepciones, solo en Trenes: el color de las líneas y el pin de "Dónde estoy".
 - Pantalla `.screen` de alto completo: título arriba-izquierda, contenido al medio, **acciones y navegación apiladas abajo-izquierda**, una por línea.
 - Fuentes solo del sistema (nada que descargar → funciona offline).
 
