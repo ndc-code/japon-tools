@@ -1,0 +1,309 @@
+.trenes__cities .link {
+    min-height: 0;
+    padding: 0.1em 0;
+}
+
+.trenes__cities .link[aria-pressed="true"],
+[data-trenes] .screen__bottom .link[aria-pressed="true"] {
+    color: var(--color-text);
+}
+
+.trenes__search {
+    display: block;
+    width: 100%;
+    margin-top: var(--space-1);
+    padding: 0.2em 0;
+    border: 0;
+    border-bottom: 1px solid var(--color-line);
+    border-radius: var(--radius);
+    background: none;
+    font-size: var(--text-m);
+    outline: none;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+.trenes__search::placeholder {
+    color: var(--color-muted);
+}
+
+/* El mapa va de borde a borde. */
+.trenes__middle {
+    position: relative;
+    margin: 0 calc(var(--space-3) * -1);
+    padding: 0;
+    overflow: hidden !important;
+}
+
+.trenes__map {
+    position: absolute;
+    inset: 0;
+}
+
+.trenes__map canvas {
+    display: block;
+    touch-action: none;
+    cursor: grab;
+}
+
+.trenes__map canvas:active {
+    cursor: grabbing;
+}
+
+.trenes__labels {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    font-size: 13px;
+    line-height: 18px;
+}
+
+.trenes__labels span,
+.trenes__here {
+    position: absolute;
+    top: 0;
+    left: 0;
+    white-space: nowrap;
+}
+
+/* Borde blanco para que el nombre se lea encima de las líneas. */
+.trenes__labels span {
+    text-shadow: 0 0 2px #fff, 0 0 2px #fff, 0 0 3px #fff, 0 0 3px #fff;
+}
+
+.trenes__labels .is-minor {
+    color: var(--color-muted);
+}
+
+.trenes__labels .is-chosen {
+    padding: 0 0.25em;
+    background: var(--color-text);
+    color: var(--color-bg);
+    text-shadow: none;
+}
+
+.trenes__here {
+    z-index: 1;
+}
+
+/* La punta del pin cae justo en la posición. */
+.trenes__here .trenes__pin {
+    position: absolute;
+    left: -11px;
+    bottom: 0;
+    width: 22px;
+    height: 31px;
+    max-width: none;
+    color: var(--color-link);
+    filter: drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff);
+}
+
+.trenes__credit {
+    position: absolute;
+    right: var(--space-3);
+    bottom: 0;
+    padding: 0.3em 0 0.3em 0.5em;
+    background: var(--color-bg);
+    color: var(--color-muted);
+    font-size: 11px;
+    text-decoration: none;
+}
+
+/* Resultados, líneas y estaciones: tapan el mapa. */
+.trenes__list {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    padding: var(--space-2) var(--space-3);
+    background: var(--color-bg);
+    font-size: var(--text-m);
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.trenes__list .link {
+    display: flex;
+    align-items: center;
+    column-gap: 0.4em;
+    width: 100%;
+}
+
+.trenes__panel {
+    flex: none;
+    height: 7.25rem;
+    padding-top: var(--space-2);
+    border-top: 1px solid var(--color-line);
+    overflow-y: auto;
+}
+
+.trenes__panel .link-row .link {
+    display: inline-flex;
+    align-items: center;
+    column-gap: 0.3em;
+    min-height: 2.25rem;
+    font-size: 1.125rem;
+}
+
+/* Una ruta necesita más alto que una estación: el mapa cede lugar. */
+.trenes__panel.is-trip {
+    height: auto;
+    max-height: 46dvh;
+}
+
+.trenes__steps {
+    font-size: 1.125rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.trenes__steps li {
+    padding: 0.35em 0;
+}
+
+.trenes__steps .text-s {
+    font-size: 0.9375rem;
+}
+
+.trenes__steps .link {
+    display: inline-flex;
+    align-items: center;
+    column-gap: 0.3em;
+    min-height: 0;
+    font-size: inherit;
+}
+
+.trenes__swatch {
+    flex: none;
+    width: 0.7em;
+    height: 0.7em;
+}
+
+/* Toggle arriba a la derecha (altura del título); pin abajo a la derecha (altura de "← Tools"). */
+[data-trenes] .screen__top,
+[data-trenes] .screen__bottom {
+    position: relative;
+}
+
+/* Que tocar al lado del pin no lleve al home. */
+[data-trenes] .screen__bottom > a.link {
+    width: fit-content;
+}
+
+/* Toggle 2D | 3D: la vista activa en negativo. */
+.trenes__toggle {
+    position: absolute;
+    top: 5px;
+    right: 0;
+    display: flex;
+    border: 1px solid var(--color-line);
+}
+
+.trenes__toggle button {
+    position: relative;
+    min-width: 2.25rem;
+    height: 1.5rem;
+    padding: 0 0.4em;
+    border: 0;
+    border-radius: var(--radius);
+    background: none;
+    color: var(--color-link);
+    font-size: 1rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+/* Se ve chico, pero se toca en 44 px de alto. */
+.trenes__toggle button::after {
+    content: "";
+    position: absolute;
+    inset: -10px 0;
+}
+
+.trenes__toggle button[aria-pressed="true"] {
+    background: var(--color-text);
+    color: var(--color-bg);
+}
+
+.trenes__toggle button:focus-visible {
+    outline: 2px solid var(--color-link);
+    outline-offset: 2px;
+}
+
+.trenes__locate {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end; /* el dibujo queda alineado al borde */
+    width: var(--tap-min);
+}
+
+.trenes__locate .trenes__pin {
+    flex: none;
+    width: 1rem;
+    height: 1.4rem;
+}
+
+[data-trenes] .screen__bottom {
+    padding-top: var(--space-2);
+}
+
+/* Desktop: título, ciudades y buscador en una fila, y acciones en otra, para dar alto al mapa. */
+@media (min-width: 1024px) {
+    [data-trenes] .screen__top {
+        display: flex;
+        align-items: baseline;
+        column-gap: var(--space-5);
+        padding-bottom: var(--space-2);
+    }
+
+    .trenes__search {
+        flex: 1;
+    }
+
+    .trenes__toggle {
+        position: static;
+        order: 1;
+        align-self: center;
+    }
+
+    .trenes__locate {
+        position: static;
+    }
+
+    [data-trenes] .screen__bottom {
+        align-items: center;
+        font-size: var(--text-m);
+    }
+
+    [data-trenes] .screen__bottom > .link-row {
+        display: contents;
+    }
+
+    .trenes__panel {
+        height: 6.5rem;
+    }
+
+    /* Los pasos, uno al lado del otro. */
+    .trenes__steps {
+        display: flex;
+        flex-wrap: wrap;
+        column-gap: var(--space-6);
+    }
+
+    .trenes__labels {
+        font-size: 14px;
+    }
+
+    .trenes__list {
+        columns: 3;
+        column-gap: var(--space-6);
+    }
+
+    .trenes__list li {
+        break-inside: avoid;
+    }
+}

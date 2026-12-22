@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Trenes · Japón Tools</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="manifest" href="../../../manifest.webmanifest" />
+    <link rel="icon" href="../../../src/assets/icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="../../../src/assets/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Japón" />
+    <link rel="stylesheet" href="../../styles.css" />
+</head>
+
+<body data-trenes>
+    <main class="screen screen--fixed">
+        <div class="screen__top">
+            <h1>Trenes</h1>
+            <div class="trenes__toggle" role="group" aria-label="Vista del mapa" data-tn-views>
+                <button type="button" aria-pressed="true" data-tn-view="2d">2D</button>
+                <button type="button" aria-pressed="false" data-tn-view="3d">3D</button>
+            </div>
+            <div class="link-row text-m trenes__cities" data-tn-cities></div>
+            <label class="visually-hidden" for="tn-search">Buscar estación o lugar</label>
+            <input class="trenes__search" id="tn-search" type="search" placeholder="Buscar estación o lugar…" autocomplete="off"
+                autocorrect="off" spellcheck="false" enterkeyhint="search" data-tn-search />
+        </div>
+
+        <div class="screen__middle trenes__middle">
+            <div class="trenes__map" role="img" aria-label="Mapa de trenes" data-tn-map></div>
+            <ul class="trenes__list" data-tn-list hidden></ul>
+            <a class="trenes__credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">©
+                OpenStreetMap</a>
+        </div>
+
+        <section class="trenes__panel text-m" aria-live="polite" data-tn-panel></section>
+
+        <nav class="screen__bottom">
+            <button class="link" type="button" aria-pressed="false" data-tn-trip>Cómo llego</button>
+            <div class="link-row">
+                <button class="link" type="button" aria-pressed="false" data-tn-lines>Líneas</button>
+                <button class="link" type="button" aria-pressed="false" data-tn-shinkansen>Shinkansen</button>
+            </div>
+            <a class="link" href="../../../index.html">← Tools</a>
+            <button class="link trenes__locate" type="button" aria-label="Dónde estoy" data-tn-here>
+                <svg class="trenes__pin" viewBox="0 0 20 28" aria-hidden="true">
+                    <path fill="currentColor" fill-rule="evenodd"
+                        d="M10 0A10 10 0 0 0 0 10c0 7 10 18 10 18s10-11 10-18A10 10 0 0 0 10 0zm0 14a4 4 0 1 1 0-8 4 4 0 0 1 0 8z" />
+                </svg>
+            </button>
+        </nav>
+    </main>
+
+    <script type="module" src="../../main.js"></script>
+</body>
+
+</html>

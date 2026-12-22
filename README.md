@@ -4,6 +4,7 @@ Herramientas para el viaje a Japón, pensadas para el celular. Gratis, sin cuent
 
 - **Conversor** yen ↔ dólar. La cotización viene de [Frankfurter](https://frankfurter.dev) (BCE) y queda guardada: sin señal usa la última.
 - **Traductor** español ↔ japonés con [MyMemory](https://mymemory.translated.net) (necesita internet) y **frases** clave por categoría con rōmaji que funcionan siempre. "Mostrar" pone el japonés en grande para enseñarlo; "Escuchar" lo lee en voz alta.
+- **Trenes** de Tokio, Kioto y Osaka (y el Shinkansen que las une): mapa en 2D y 3D, buscador de estaciones, líneas, "Dónde estoy" y "Cómo llego" (qué líneas tomar entre estaciones, 75 lugares conocidos y tu hotel). Funciona sin señal. No tiene horarios. Datos © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright) (ODbL); el dibujo usa [Three.js](https://threejs.org) (MIT), incluido en el repo.
 
 ## Correr local
 

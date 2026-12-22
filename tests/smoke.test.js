@@ -9,4 +9,5 @@ test("estructura base existe", () => {
   const html = fs.readFileSync("index.html", "utf8");
   assert.ok(html.includes('href="./src/pages/conversor/conversor.html"'));
   assert.ok(html.includes('href="./src/pages/traductor/traductor.html"'));
+  assert.ok(html.includes('href="./src/pages/trenes/trenes.html"'));
 });
